@@ -1,7 +1,25 @@
-# UN6C v1.0 field conventions
+# UN6C v1.0.1 field conventions
 
-The authoritative current correspondence layer is `data/current/`. Each JSONL object records `doc_key`, `doc_id`, `session`, `key`, `display_order_candidate`, `english_text`, `arabic_text`, source-unit arrays `en` and `ar` when known, `visible`, `source`, `correspondence_type`, and `review_status`. Baseline rows have `source=baseline_unmodified` or `baseline_edited`; inserted website rows have `source=added_current`. Fields are sparse when original source anchors or optional metadata are unavailable. A nonempty source-unit array is not guaranteed for added rows. See the release README for limitations and `metadata/REVIEW_STATUS.tsv` for document statuses.
+The correspondence dataset is UTF-8 JSON Lines (JSONL), with one record per line, compressed with gzip.
+
+| Field | Meaning |
+|---|---|
+| `id` | Unique release record identifier, combining the document identity and zero-padded row ordinal. |
+| `doc_key` | Corpus document key linking the correspondence to its admitted document identity. |
+| `doc_id` | UN document identity, with revision, addendum or corrigendum suffix where applicable. |
+| `session` | General Assembly session number, 45–79. |
+| `row` | One-based correspondence order within the document. |
+| `alignment` | `bilingual`, `EN_ONLY` or `AR_ONLY`, according to the presence of English and Arabic text. |
+| `en`, `ar` | Original English and Arabic source-unit identifier arrays, when established. Empty arrays indicate unavailable unit membership; identifiers are not inferred from text. |
+| `english_text` | Released English text; empty for Arabic-only records. |
+| `arabic_text` | Released Arabic text; empty for English-only records. |
+
+The session TSV files provide the corresponding text and core identification fields: `id`, `document_id` (the JSONL `doc_id`), `session`, `row`, `alignment`, `english_text` and `arabic_text`. Use JSONL when source-unit arrays and document keys are required.
+
+The document-level identifiers and row numbers support deterministic retrieval of records in document order. A row may be a sentence, grouped passage, legal clause, heading, table row or corresponding documentary metadata.
+
+The document index records per-document session, bilingual and one-sided record counts, and English and Arabic whitespace-delimited word counts. The session index records the same counts aggregated by session.
 
 ## Translation memory
 
-The TMX 1.4 derivative uses UTF-8, `en` and `ar` language tags, one `tu` per active bilingual website correspondence, and UN6C-specific `<prop>` metadata. Empty, excluded and monolingual records remain accessible in JSONL. Invalid XML 1.0 code points, if any, are replaced with U+FFFD in TMX only; see `metadata/TMX_EXPORT_STATS.json`.
+TMX 1.4 uses UTF-8, language tags `en` and `ar`, one `tu` per bilingual correspondence, and document identity and session properties. All one-sided records remain in the JSONL and TSV dataset and are omitted from TMX.

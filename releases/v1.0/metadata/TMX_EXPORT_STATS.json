@@ -1,202 +1,259 @@
 {
-  "excluded_from_tmx_but_retained_in_jsonl": 3420,
-  "files": [
-    "data/tmx/UN6C_v1.0_en-ar.tmx.gz"
-  ],
   "format": "TMX 1.4",
-  "input_visible_rows": 276838,
-  "invalid_xml_characters_replaced_in_tmx": 92,
-  "jsonl_remains_source_of_truth": true,
-  "note": "TMX represents matched EN+AR text groups only. For unmatched records, empty rows, richer structure, and exact Unicode text, use current JSONL. TMX does not confer manual-review approval.",
+  "version": "1.0.1",
+  "source_layer": "UN6C correspondence dataset",
+  "input_correspondence_records": 290447,
+  "translation_units": 290290,
+  "excluded_from_tmx_but_retained_in_jsonl_and_tsv": 157,
+  "invalid_xml_characters_replaced_in_tmx": 0,
+  "files": [
+    "data/tmx/UN6C_v1.0_en-ar.tmx.gz",
+    "data/tmx/sessions/session_45.tmx.gz",
+    "data/tmx/sessions/session_46.tmx.gz",
+    "data/tmx/sessions/session_47.tmx.gz",
+    "data/tmx/sessions/session_48.tmx.gz",
+    "data/tmx/sessions/session_49.tmx.gz",
+    "data/tmx/sessions/session_50.tmx.gz",
+    "data/tmx/sessions/session_51.tmx.gz",
+    "data/tmx/sessions/session_52.tmx.gz",
+    "data/tmx/sessions/session_53.tmx.gz",
+    "data/tmx/sessions/session_54.tmx.gz",
+    "data/tmx/sessions/session_55.tmx.gz",
+    "data/tmx/sessions/session_56.tmx.gz",
+    "data/tmx/sessions/session_57.tmx.gz",
+    "data/tmx/sessions/session_58.tmx.gz",
+    "data/tmx/sessions/session_59.tmx.gz",
+    "data/tmx/sessions/session_60.tmx.gz",
+    "data/tmx/sessions/session_61.tmx.gz",
+    "data/tmx/sessions/session_62.tmx.gz",
+    "data/tmx/sessions/session_63.tmx.gz",
+    "data/tmx/sessions/session_64.tmx.gz",
+    "data/tmx/sessions/session_65.tmx.gz",
+    "data/tmx/sessions/session_66.tmx.gz",
+    "data/tmx/sessions/session_67.tmx.gz",
+    "data/tmx/sessions/session_68.tmx.gz",
+    "data/tmx/sessions/session_69.tmx.gz",
+    "data/tmx/sessions/session_70.tmx.gz",
+    "data/tmx/sessions/session_71.tmx.gz",
+    "data/tmx/sessions/session_72.tmx.gz",
+    "data/tmx/sessions/session_73.tmx.gz",
+    "data/tmx/sessions/session_74.tmx.gz",
+    "data/tmx/sessions/session_75.tmx.gz",
+    "data/tmx/sessions/session_76.tmx.gz",
+    "data/tmx/sessions/session_77.tmx.gz",
+    "data/tmx/sessions/session_78.tmx.gz",
+    "data/tmx/sessions/session_79.tmx.gz"
+  ],
   "sessions": {
     "45": {
-      "explicit_monolingual": 54,
-      "tmx_units": 7953,
-      "visible": 8007
+      "correspondence_records": 8269,
+      "tmx_units": 8266,
+      "EN_ONLY": 1,
+      "AR_ONLY": 2
     },
     "46": {
-      "explicit_monolingual": 333,
-      "no_english_text": 2,
-      "tmx_units": 8584,
-      "visible": 8919
+      "correspondence_records": 9582,
+      "tmx_units": 9572,
+      "EN_ONLY": 7,
+      "AR_ONLY": 3
     },
     "47": {
-      "explicit_monolingual": 91,
-      "tmx_units": 7355,
-      "visible": 7446
+      "correspondence_records": 7757,
+      "tmx_units": 7743,
+      "EN_ONLY": 8,
+      "AR_ONLY": 6
     },
     "48": {
-      "explicit_monolingual": 12,
-      "tmx_units": 5323,
-      "visible": 5335
+      "correspondence_records": 5370,
+      "tmx_units": 5368,
+      "EN_ONLY": 1,
+      "AR_ONLY": 1
     },
     "49": {
-      "explicit_monolingual": 25,
-      "tmx_units": 8615,
-      "visible": 8640
+      "correspondence_records": 8808,
+      "tmx_units": 8805,
+      "EN_ONLY": 3,
+      "AR_ONLY": 0
     },
     "50": {
-      "explicit_monolingual": 264,
-      "tmx_units": 7329,
-      "visible": 7593
+      "correspondence_records": 7895,
+      "tmx_units": 7882,
+      "EN_ONLY": 12,
+      "AR_ONLY": 1
     },
     "51": {
-      "explicit_monolingual": 51,
-      "tmx_units": 7894,
-      "visible": 7945
+      "correspondence_records": 8236,
+      "tmx_units": 8220,
+      "EN_ONLY": 16,
+      "AR_ONLY": 0
     },
     "52": {
-      "explicit_monolingual": 97,
-      "tmx_units": 7653,
-      "visible": 7750
+      "correspondence_records": 8485,
+      "tmx_units": 8485,
+      "EN_ONLY": 0,
+      "AR_ONLY": 0
     },
     "53": {
-      "explicit_monolingual": 19,
-      "tmx_units": 6502,
-      "visible": 6521
+      "correspondence_records": 6791,
+      "tmx_units": 6791,
+      "EN_ONLY": 0,
+      "AR_ONLY": 0
     },
     "54": {
-      "explicit_monolingual": 97,
-      "tmx_units": 8321,
-      "visible": 8418
+      "correspondence_records": 8745,
+      "tmx_units": 8740,
+      "EN_ONLY": 2,
+      "AR_ONLY": 3
     },
     "55": {
-      "explicit_monolingual": 29,
-      "tmx_units": 7995,
-      "visible": 8024
+      "correspondence_records": 9023,
+      "tmx_units": 9017,
+      "EN_ONLY": 6,
+      "AR_ONLY": 0
     },
     "56": {
-      "explicit_monolingual": 36,
-      "tmx_units": 6134,
-      "visible": 6170
+      "correspondence_records": 6927,
+      "tmx_units": 6927,
+      "EN_ONLY": 0,
+      "AR_ONLY": 0
     },
     "57": {
-      "explicit_monolingual": 36,
-      "tmx_units": 5944,
-      "visible": 5980
+      "correspondence_records": 6355,
+      "tmx_units": 6351,
+      "EN_ONLY": 3,
+      "AR_ONLY": 1
     },
     "58": {
-      "explicit_monolingual": 14,
-      "tmx_units": 5933,
-      "visible": 5947
+      "correspondence_records": 6558,
+      "tmx_units": 6556,
+      "EN_ONLY": 1,
+      "AR_ONLY": 1
     },
     "59": {
-      "explicit_monolingual": 38,
-      "tmx_units": 7154,
-      "visible": 7192
+      "correspondence_records": 7642,
+      "tmx_units": 7639,
+      "EN_ONLY": 3,
+      "AR_ONLY": 0
     },
     "60": {
-      "explicit_monolingual": 9,
-      "tmx_units": 6093,
-      "visible": 6102
+      "correspondence_records": 6200,
+      "tmx_units": 6199,
+      "EN_ONLY": 1,
+      "AR_ONLY": 0
     },
     "61": {
-      "explicit_monolingual": 15,
-      "no_english_text": 1,
-      "tmx_units": 6407,
-      "visible": 6423
+      "correspondence_records": 6842,
+      "tmx_units": 6842,
+      "EN_ONLY": 0,
+      "AR_ONLY": 0
     },
     "62": {
-      "explicit_monolingual": 22,
-      "tmx_units": 8323,
-      "visible": 8345
+      "correspondence_records": 8258,
+      "tmx_units": 8250,
+      "EN_ONLY": 6,
+      "AR_ONLY": 2
     },
     "63": {
-      "empty_both": 395,
-      "explicit_monolingual": 7,
-      "tmx_units": 7195,
-      "visible": 7597
+      "correspondence_records": 7498,
+      "tmx_units": 7493,
+      "EN_ONLY": 4,
+      "AR_ONLY": 1
     },
     "64": {
-      "empty_both": 46,
-      "explicit_monolingual": 14,
-      "tmx_units": 7220,
-      "visible": 7280
+      "correspondence_records": 7268,
+      "tmx_units": 7263,
+      "EN_ONLY": 5,
+      "AR_ONLY": 0
     },
     "65": {
-      "explicit_monolingual": 29,
-      "no_arabic_text": 2,
-      "tmx_units": 6985,
-      "visible": 7016
+      "correspondence_records": 7054,
+      "tmx_units": 7041,
+      "EN_ONLY": 10,
+      "AR_ONLY": 3
     },
     "66": {
-      "explicit_monolingual": 32,
-      "tmx_units": 7428,
-      "visible": 7460
+      "correspondence_records": 7626,
+      "tmx_units": 7612,
+      "EN_ONLY": 10,
+      "AR_ONLY": 4
     },
     "67": {
-      "explicit_monolingual": 3,
-      "tmx_units": 7370,
-      "visible": 7373
+      "correspondence_records": 7296,
+      "tmx_units": 7295,
+      "EN_ONLY": 1,
+      "AR_ONLY": 0
     },
     "68": {
-      "explicit_monolingual": 30,
-      "tmx_units": 9887,
-      "visible": 9917
+      "correspondence_records": 9880,
+      "tmx_units": 9880,
+      "EN_ONLY": 0,
+      "AR_ONLY": 0
     },
     "69": {
-      "explicit_monolingual": 116,
-      "tmx_units": 9833,
-      "visible": 9949
+      "correspondence_records": 10955,
+      "tmx_units": 10954,
+      "EN_ONLY": 0,
+      "AR_ONLY": 1
     },
     "70": {
-      "explicit_monolingual": 62,
-      "tmx_units": 9140,
-      "visible": 9202
+      "correspondence_records": 9992,
+      "tmx_units": 9990,
+      "EN_ONLY": 2,
+      "AR_ONLY": 0
     },
     "71": {
-      "explicit_monolingual": 106,
-      "tmx_units": 4000,
-      "visible": 4106
+      "correspondence_records": 4925,
+      "tmx_units": 4919,
+      "EN_ONLY": 4,
+      "AR_ONLY": 2
     },
     "72": {
-      "explicit_monolingual": 62,
-      "tmx_units": 3431,
-      "visible": 3493
+      "correspondence_records": 4195,
+      "tmx_units": 4194,
+      "EN_ONLY": 0,
+      "AR_ONLY": 1
     },
     "73": {
-      "explicit_monolingual": 285,
-      "tmx_units": 7383,
-      "visible": 7668
+      "correspondence_records": 7422,
+      "tmx_units": 7421,
+      "EN_ONLY": 1,
+      "AR_ONLY": 0
     },
     "74": {
-      "explicit_monolingual": 240,
-      "tmx_units": 7272,
-      "visible": 7512
+      "correspondence_records": 7263,
+      "tmx_units": 7258,
+      "EN_ONLY": 1,
+      "AR_ONLY": 4
     },
     "75": {
-      "explicit_monolingual": 418,
-      "tmx_units": 8081,
-      "visible": 8499
+      "correspondence_records": 8208,
+      "tmx_units": 8207,
+      "EN_ONLY": 1,
+      "AR_ONLY": 0
     },
     "76": {
-      "explicit_monolingual": 129,
-      "tmx_units": 10942,
-      "visible": 11071
+      "correspondence_records": 12116,
+      "tmx_units": 12115,
+      "EN_ONLY": 1,
+      "AR_ONLY": 0
     },
     "77": {
-      "explicit_monolingual": 79,
-      "tmx_units": 17135,
-      "visible": 17214
+      "correspondence_records": 18310,
+      "tmx_units": 18302,
+      "EN_ONLY": 7,
+      "AR_ONLY": 1
     },
     "78": {
-      "explicit_monolingual": 67,
-      "tmx_units": 19816,
-      "visible": 19883
+      "correspondence_records": 21498,
+      "tmx_units": 21495,
+      "EN_ONLY": 3,
+      "AR_ONLY": 0
     },
     "79": {
-      "explicit_monolingual": 53,
-      "tmx_units": 788,
-      "visible": 841
+      "correspondence_records": 1198,
+      "tmx_units": 1198,
+      "EN_ONLY": 0,
+      "AR_ONLY": 0
     }
-  },
-  "source": "data/current/WEBSITE_VISIBLE_CORRESPONDENCES.jsonl.gz (or session shards)",
-  "tmx_omission_reasons": {
-    "empty_both": 441,
-    "explicit_monolingual": 2974,
-    "no_arabic_text": 2,
-    "no_english_text": 3
-  },
-  "tmx_translation_units": 273418,
-  "version": "v1.0"
+  }
 }

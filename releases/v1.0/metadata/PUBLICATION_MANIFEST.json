@@ -1,49 +1,610 @@
 {
-  "browser_pixel_parity_checked": false,
-  "dataset": "UN6C",
-  "included_review_statuses": [
-    "finished",
-    "in_progress",
-    "not_reviewed"
+  "release": "v1.0.1",
+  "release_date": "2027-01-01",
+  "statistics": {
+    "version": "1.0.1",
+    "date": "2027-01-01",
+    "documents": 1957,
+    "sessions": 35,
+    "bilingual_rows": 290290,
+    "english_only_rows": 120,
+    "arabic_only_rows": 37,
+    "records": 290447,
+    "english_words": 9062482,
+    "arabic_words": 7845116,
+    "word_count_definition": "Whitespace-delimited tokens in exported English and Arabic segment text; excludes blank side.",
+    "format_notes": "Text is preserved as selected in the corpus, with line-ending and page-feed whitespace normalised to LF for interoperable text and XML formats. Blank-both records and excluded material are omitted. TMX contains bilingual records only; JSONL and TSV also retain one-sided records. Original unit IDs are provenance anchors and may be empty on segments created within a larger original unit."
+  },
+  "files": [
+    {
+      "file": "data/current/WEBSITE_VISIBLE_CORRESPONDENCES.jsonl.gz",
+      "bytes": 47309005,
+      "sha256": "1a61e31e4db11de83a3ffece7d036e18511a99da2004391c23bbfc9fbd04752c"
+    },
+    {
+      "file": "data/current/sessions/session_45.jsonl.gz",
+      "bytes": 1415774,
+      "sha256": "3b1979f55b9d839dd2dd1976d3af5642c005ff62c92ee59017cbfb5673c08f3d"
+    },
+    {
+      "file": "data/current/sessions/session_45.tsv.gz",
+      "bytes": 1292217,
+      "sha256": "70d9219ff0e0ad585f7e2df84fcaf82b099aa3fbd424bfdd492468a95d26d5a0"
+    },
+    {
+      "file": "data/current/sessions/session_46.jsonl.gz",
+      "bytes": 1601054,
+      "sha256": "d93531fa35a7feae47412ed107eaaf237f0e52e30ca679e68fab51466dc3b1ac"
+    },
+    {
+      "file": "data/current/sessions/session_46.tsv.gz",
+      "bytes": 1463766,
+      "sha256": "abb298ff8310ddf1013acdcf1fc4157edb96bac1b4768d77713f7d580a7fbcbf"
+    },
+    {
+      "file": "data/current/sessions/session_47.jsonl.gz",
+      "bytes": 1234289,
+      "sha256": "969ac2927ea8fb2a4b13d2b622e5213f77136b4a2cfd505ee981322fe906344b"
+    },
+    {
+      "file": "data/current/sessions/session_47.tsv.gz",
+      "bytes": 1121932,
+      "sha256": "172d03548c5120025af6ae14865689b8eab8a168ea67b050b5ed884fbeea4297"
+    },
+    {
+      "file": "data/current/sessions/session_48.jsonl.gz",
+      "bytes": 952325,
+      "sha256": "d09b0145703720c92968793b246dc59d49dfedfb0686301670cf053919134eaa"
+    },
+    {
+      "file": "data/current/sessions/session_48.tsv.gz",
+      "bytes": 870003,
+      "sha256": "9071e8fde8663517216a0a185a4ecb03b386c3eb117b5aba11eac99963dac426"
+    },
+    {
+      "file": "data/current/sessions/session_49.jsonl.gz",
+      "bytes": 1537743,
+      "sha256": "f85689f75e2bf52861ccdf555778453cbb0f9d8edd0d91cbc777c3e1ca663412"
+    },
+    {
+      "file": "data/current/sessions/session_49.tsv.gz",
+      "bytes": 1404319,
+      "sha256": "0f7596da6d9e0034bf41358a59d5022b406bc909e31f5cd466f31dd84622dc90"
+    },
+    {
+      "file": "data/current/sessions/session_50.jsonl.gz",
+      "bytes": 1304009,
+      "sha256": "1d2bf483e88471c7012387aa1e81f26c66802f3722bf3b06bde2c70486dab332"
+    },
+    {
+      "file": "data/current/sessions/session_50.tsv.gz",
+      "bytes": 1186355,
+      "sha256": "5d1ec2811db5395babce9296c66783c70414ad6e01a20323fbf23cb31f4b6cac"
+    },
+    {
+      "file": "data/current/sessions/session_51.jsonl.gz",
+      "bytes": 1261544,
+      "sha256": "9b65e405b103a63e0b413d88db39ce6c8f8fda6d681b1a40e742bf5c04fc0f84"
+    },
+    {
+      "file": "data/current/sessions/session_51.tsv.gz",
+      "bytes": 1134607,
+      "sha256": "f39ccf9657884560752ad5967fffd7eda72c6347834f97d1fb2631594f753c27"
+    },
+    {
+      "file": "data/current/sessions/session_52.jsonl.gz",
+      "bytes": 1390080,
+      "sha256": "a42a6ee834795b944f543f31ecfd37a0b92c353d7ed3d5e1371b49240ebb87d0"
+    },
+    {
+      "file": "data/current/sessions/session_52.tsv.gz",
+      "bytes": 1267128,
+      "sha256": "9875e2018e785959bf870506146e8f390530ef2c0f89fe893491cabd0da431e1"
+    },
+    {
+      "file": "data/current/sessions/session_53.jsonl.gz",
+      "bytes": 1133591,
+      "sha256": "8af0d350e5525087e15117794055753a27356aeaae9d0512d0723f5fa9046970"
+    },
+    {
+      "file": "data/current/sessions/session_53.tsv.gz",
+      "bytes": 1027373,
+      "sha256": "26a98f4f58da48f5813a297740d59b3512a89bcfed6d03604952b659efc30f71"
+    },
+    {
+      "file": "data/current/sessions/session_54.jsonl.gz",
+      "bytes": 1511648,
+      "sha256": "354f3f99be0de13e2b515bc022ac3fce700823a69b8a20f2410d728f5719aff2"
+    },
+    {
+      "file": "data/current/sessions/session_54.tsv.gz",
+      "bytes": 1400848,
+      "sha256": "c7112d9e87c76c1c4ce343bc185d40ca7b1e9d5f7928021e7bb8f2e4996fe0ac"
+    },
+    {
+      "file": "data/current/sessions/session_55.jsonl.gz",
+      "bytes": 1410850,
+      "sha256": "519a8737f1b6451ab547418e13ea56f4bc49866e3ab589764cb47406946b9955"
+    },
+    {
+      "file": "data/current/sessions/session_55.tsv.gz",
+      "bytes": 1274841,
+      "sha256": "936f5e31f4b760939f59e4390bbc4a86eb07bab38a2e1501aa687335776e5436"
+    },
+    {
+      "file": "data/current/sessions/session_56.jsonl.gz",
+      "bytes": 1155734,
+      "sha256": "a463792715e1e93429a15308ec37e62d71c0dc864914359d80da0482ad3854d7"
+    },
+    {
+      "file": "data/current/sessions/session_56.tsv.gz",
+      "bytes": 1049522,
+      "sha256": "37498a3a0767f64a951d9917f99979742a1ef52405027d26adb11a873b2049a4"
+    },
+    {
+      "file": "data/current/sessions/session_57.jsonl.gz",
+      "bytes": 1095874,
+      "sha256": "af85168521b75ff44e0edd6cab201092545d4abd334b15e4d026a956d8319c93"
+    },
+    {
+      "file": "data/current/sessions/session_57.tsv.gz",
+      "bytes": 994585,
+      "sha256": "dffd34867bce4aa507eec2477abf9b8a4b1566cbd7efbc38588d374950c1142c"
+    },
+    {
+      "file": "data/current/sessions/session_58.jsonl.gz",
+      "bytes": 1096177,
+      "sha256": "d41f9caac291d9394dc517cb6c4e6bd08606c4a19ccdc90a299e244850832aaf"
+    },
+    {
+      "file": "data/current/sessions/session_58.tsv.gz",
+      "bytes": 998771,
+      "sha256": "8b7c90053263423555edfdce86878b311fa34c2ecddc9b734c3b1291523fffff"
+    },
+    {
+      "file": "data/current/sessions/session_59.jsonl.gz",
+      "bytes": 1319421,
+      "sha256": "d6830985a96f31da52c1b702897419c2365b20d6e5e9802ea9db5427139e6e70"
+    },
+    {
+      "file": "data/current/sessions/session_59.tsv.gz",
+      "bytes": 1195124,
+      "sha256": "2d1248c5d6899a3b384c3197529791cbdc03e46f2a0b03cfd0f2f2b3cb265b1a"
+    },
+    {
+      "file": "data/current/sessions/session_60.jsonl.gz",
+      "bytes": 975732,
+      "sha256": "dfd34665c340258b546073d5114ec6dc0d90aae686e0ce1668f2d70f597e8c7d"
+    },
+    {
+      "file": "data/current/sessions/session_60.tsv.gz",
+      "bytes": 886979,
+      "sha256": "c4b92dbb3e0ec4f1b003092a9a6f48c8b829714853129fc47c75376bb0012f57"
+    },
+    {
+      "file": "data/current/sessions/session_61.jsonl.gz",
+      "bytes": 1154908,
+      "sha256": "3efb51b55dd152b4911098c2a9f83d1e5a5d1dda0e6cf5cf4c6cd1441de844ff"
+    },
+    {
+      "file": "data/current/sessions/session_61.tsv.gz",
+      "bytes": 1043515,
+      "sha256": "0d6d871a0a6a378eac1e8fdae43c7a124b8d108bba3572586caf67f99f06e706"
+    },
+    {
+      "file": "data/current/sessions/session_62.jsonl.gz",
+      "bytes": 1259761,
+      "sha256": "8f095cb7983d572ad80a9020d45e955fda1a12ceb3989583d533d235fb5f885f"
+    },
+    {
+      "file": "data/current/sessions/session_62.tsv.gz",
+      "bytes": 1198054,
+      "sha256": "63b25a28dc5df81c48daf9e0b5b1137b959019a8df850de1472e5299dba50f36"
+    },
+    {
+      "file": "data/current/sessions/session_63.jsonl.gz",
+      "bytes": 1150931,
+      "sha256": "d247194293914081c394fc23d3aa8f5829d90877921cd013e25e51af0543488b"
+    },
+    {
+      "file": "data/current/sessions/session_63.tsv.gz",
+      "bytes": 1096403,
+      "sha256": "2789695d4b10b6db786e97613fe38614aa82f1abe83152bb8ef4241d05e79fda"
+    },
+    {
+      "file": "data/current/sessions/session_64.jsonl.gz",
+      "bytes": 1123877,
+      "sha256": "f085bedfdf5cb06911ad061571feab1b41a67105a1c8cad7318245782d11e978"
+    },
+    {
+      "file": "data/current/sessions/session_64.tsv.gz",
+      "bytes": 1069758,
+      "sha256": "76ddb52802c99479ad7a063f5b33e24acb1008ba2cc93f96fcb9a1649cb4ad61"
+    },
+    {
+      "file": "data/current/sessions/session_65.jsonl.gz",
+      "bytes": 1291006,
+      "sha256": "46f7eaf8cdd3b078e4ef76510c1416c2d5ed003c442ffea0bab575e7ece19617"
+    },
+    {
+      "file": "data/current/sessions/session_65.tsv.gz",
+      "bytes": 1181689,
+      "sha256": "62b6b98c089fdcd3a56016b185803234d56092396088379a98849d00b1c5f963"
+    },
+    {
+      "file": "data/current/sessions/session_66.jsonl.gz",
+      "bytes": 1426952,
+      "sha256": "22100fe43dc28bcb1bc69b601ba9bcc95a12c567f61aba16559551ea50f1e5e6"
+    },
+    {
+      "file": "data/current/sessions/session_66.tsv.gz",
+      "bytes": 1342290,
+      "sha256": "91abb7828cf19043f84d402a8086c1b6b701ca4ba41fc33a20479814d1ee759d"
+    },
+    {
+      "file": "data/current/sessions/session_67.jsonl.gz",
+      "bytes": 1188576,
+      "sha256": "8fd435cf84f4e7ce8763825b2668035afa49732b682d02fcb59fb70470a8d252"
+    },
+    {
+      "file": "data/current/sessions/session_67.tsv.gz",
+      "bytes": 1133553,
+      "sha256": "45a582f613bd226dbea883630b35c4a2c70b9b590bef0dfde0627223d38a71fa"
+    },
+    {
+      "file": "data/current/sessions/session_68.jsonl.gz",
+      "bytes": 1555028,
+      "sha256": "6e631f718246611e2192fa0c75244a631312339197226f578a9aa4dc8052f1b5"
+    },
+    {
+      "file": "data/current/sessions/session_68.tsv.gz",
+      "bytes": 1481532,
+      "sha256": "44bc9e4444c051fdb65f81c0dad55ff5e4876c1cc7a65d5d46132be173dac0e8"
+    },
+    {
+      "file": "data/current/sessions/session_69.jsonl.gz",
+      "bytes": 1891574,
+      "sha256": "204284c2af100952da32b60abb3c778c594fc1736b4515b970f8425e487af0b4"
+    },
+    {
+      "file": "data/current/sessions/session_69.tsv.gz",
+      "bytes": 1723836,
+      "sha256": "1ef1e334c893f02e945e1f66b0d12d713e5af139e35599400b7a37119459fe61"
+    },
+    {
+      "file": "data/current/sessions/session_70.jsonl.gz",
+      "bytes": 1665434,
+      "sha256": "ce54367382ed8a6788c07ec2b4c56c87a9e1faac04e39c18ca973e46a363ae1b"
+    },
+    {
+      "file": "data/current/sessions/session_70.tsv.gz",
+      "bytes": 1522132,
+      "sha256": "cd22f38e7381af4d279fb6fb09796e2cbe985f646d5dd5564a52a9a1791484c5"
+    },
+    {
+      "file": "data/current/sessions/session_71.jsonl.gz",
+      "bytes": 785472,
+      "sha256": "b1647608a04fbaae970da3c135980131feb4af46081ea2fe3aceb1a7ba99cb99"
+    },
+    {
+      "file": "data/current/sessions/session_71.tsv.gz",
+      "bytes": 721745,
+      "sha256": "fa86ac0befdc10026a0746590ad7530bc798bfe57b1b8cb79a8fdc48d13abc62"
+    },
+    {
+      "file": "data/current/sessions/session_72.jsonl.gz",
+      "bytes": 631216,
+      "sha256": "4c6d92451429da19d658d3f5ccd372a033be14379efde1659ac89cd7c1bc5f04"
+    },
+    {
+      "file": "data/current/sessions/session_72.tsv.gz",
+      "bytes": 578420,
+      "sha256": "2ee180b8a3c97740a5572abf3ff749a36f05ec5f93d4774aac8fd8630f37f9da"
+    },
+    {
+      "file": "data/current/sessions/session_73.jsonl.gz",
+      "bytes": 1019437,
+      "sha256": "1ba4e39164db8463fd7ab961f8ab55f796e87af9a5d98a7183ed43a3884b0d5c"
+    },
+    {
+      "file": "data/current/sessions/session_73.tsv.gz",
+      "bytes": 964914,
+      "sha256": "234bd1c3b416cec683b84585474750b0a3eac12e37b49786c3173e95d7e86c0b"
+    },
+    {
+      "file": "data/current/sessions/session_74.jsonl.gz",
+      "bytes": 1037205,
+      "sha256": "f003d9f5c8e62740bd02797f7762adeb36c1d34e285a2cacb8e1f447d9d1e66a"
+    },
+    {
+      "file": "data/current/sessions/session_74.tsv.gz",
+      "bytes": 983551,
+      "sha256": "0dcb285db9bddbd620675363ba0b11ffb4e696d78a1224e82381b1fcacf57e6f"
+    },
+    {
+      "file": "data/current/sessions/session_75.jsonl.gz",
+      "bytes": 1216617,
+      "sha256": "bc38f13be0adc43271b09102ef4c6cbda07023370b1ab7c715c28a3be2580857"
+    },
+    {
+      "file": "data/current/sessions/session_75.tsv.gz",
+      "bytes": 1154652,
+      "sha256": "7ed09444b072ec00704b0bce2272dc7eb2279fdfc21cbf70fc66189a6837a1b6"
+    },
+    {
+      "file": "data/current/sessions/session_76.jsonl.gz",
+      "bytes": 1961018,
+      "sha256": "99c51776a224f0d9a3ad8eefdf0e06c2b163c3e1f2a472857d9b76a4fca04e4d"
+    },
+    {
+      "file": "data/current/sessions/session_76.tsv.gz",
+      "bytes": 1787910,
+      "sha256": "a671931f172881a46fc998c1d6a55f3ffa282ceb041d14ba34e13919dfa5c5f0"
+    },
+    {
+      "file": "data/current/sessions/session_77.jsonl.gz",
+      "bytes": 3031711,
+      "sha256": "6b6e93458212c18884d395ba990c1c13204fd6b111fa1dc951c22f4595dd5025"
+    },
+    {
+      "file": "data/current/sessions/session_77.tsv.gz",
+      "bytes": 2765081,
+      "sha256": "0396e6bb5e77c2ddd11e991051e2467c9408e2b2356cc9c2a7b9c0a475aead38"
+    },
+    {
+      "file": "data/current/sessions/session_78.jsonl.gz",
+      "bytes": 3373698,
+      "sha256": "f60d9a83fdd57186528b111a307d97601bc42a46c1a8be8288727319264bd3a4"
+    },
+    {
+      "file": "data/current/sessions/session_78.tsv.gz",
+      "bytes": 3068056,
+      "sha256": "f5990bdeded6337acf87eedadf1a6061859e7de4268813403fe8386f4c45c195"
+    },
+    {
+      "file": "data/current/sessions/session_79.jsonl.gz",
+      "bytes": 176006,
+      "sha256": "07b517f96589765caf7a5eeccdc33d884446f9f453b6f97967edeae21d4ca719"
+    },
+    {
+      "file": "data/current/sessions/session_79.tsv.gz",
+      "bytes": 165769,
+      "sha256": "457797aa1c2160e7f01e832a02d9001664df04a7fe5cf6d4cc9ab3be7b00bc25"
+    },
+    {
+      "file": "data/tmx/UN6C_v1.0_en-ar.tmx.gz",
+      "bytes": 44519910,
+      "sha256": "d3e62a8070f57920d9725a9b64ae6c19c80f4fc71c775222df6869ce958dcfc8"
+    },
+    {
+      "file": "data/tmx/sessions/session_45.tmx.gz",
+      "bytes": 1316209,
+      "sha256": "166edbcb1545fb1fab78a5b05322630cd4f3502a6faa7e27f693765baeecdc91"
+    },
+    {
+      "file": "data/tmx/sessions/session_46.tmx.gz",
+      "bytes": 1493069,
+      "sha256": "a21193603736d56faedbcc0b849d9d151fa629015d770c78dad64ce0fb546b01"
+    },
+    {
+      "file": "data/tmx/sessions/session_47.tmx.gz",
+      "bytes": 1145652,
+      "sha256": "efdbd893b58cecf314239e91a628e46fe094a3993770477a3ec99499c86c4336"
+    },
+    {
+      "file": "data/tmx/sessions/session_48.tmx.gz",
+      "bytes": 887313,
+      "sha256": "40c097a295782d1e93d61c94f0cf5acbbc878e7197577a79a65c714ef3d462c3"
+    },
+    {
+      "file": "data/tmx/sessions/session_49.tmx.gz",
+      "bytes": 1434974,
+      "sha256": "dfe3c8b93123d0ad22f01b99b8f3f9db1dddf4e178a9ec62ca06f23ae35bf16a"
+    },
+    {
+      "file": "data/tmx/sessions/session_50.tmx.gz",
+      "bytes": 1211341,
+      "sha256": "76ae55437f3c97f9115f8e90e5db740f194c8a2e5714de64323908947e7c477e"
+    },
+    {
+      "file": "data/tmx/sessions/session_51.tmx.gz",
+      "bytes": 1164765,
+      "sha256": "0e0dadb294c70c3b80483d5d4ea80c7f9b85f2eed9aea0b4c94c32f3553b88b9"
+    },
+    {
+      "file": "data/tmx/sessions/session_52.tmx.gz",
+      "bytes": 1296747,
+      "sha256": "c2204df4d6b738e0022d8c664e979474c51984db799e1e0c29cb500d802b5919"
+    },
+    {
+      "file": "data/tmx/sessions/session_53.tmx.gz",
+      "bytes": 1056717,
+      "sha256": "11a23c4660d0ded2bb12a36eb3dba0187a1f346e062e466f4ba072d9f1075cf3"
+    },
+    {
+      "file": "data/tmx/sessions/session_54.tmx.gz",
+      "bytes": 1429832,
+      "sha256": "f8864039f04ab36b9f79d37ba7a875c61008505493fcfd28d970dbf3aedc7a7b"
+    },
+    {
+      "file": "data/tmx/sessions/session_55.tmx.gz",
+      "bytes": 1304439,
+      "sha256": "a640f66a1fcd185b74df12109fcd084b34df3aa1dc0d513cbae853aaf33baa40"
+    },
+    {
+      "file": "data/tmx/sessions/session_56.tmx.gz",
+      "bytes": 1072155,
+      "sha256": "3b01c1af0832c7e3631e378c1ccdaed5a4759a5a9ace7343fbfc3cdb0286afb7"
+    },
+    {
+      "file": "data/tmx/sessions/session_57.tmx.gz",
+      "bytes": 1015578,
+      "sha256": "1b19ab5ebeb558ee81e9c5efe452ec28cfb62d7387a472f152b80f6afb44ce60"
+    },
+    {
+      "file": "data/tmx/sessions/session_58.tmx.gz",
+      "bytes": 1020693,
+      "sha256": "2b20c3ca0b799f285cbf5f8b50ed364a5dbb9916cdb1dfc8f56bc75e18960189"
+    },
+    {
+      "file": "data/tmx/sessions/session_59.tmx.gz",
+      "bytes": 1220373,
+      "sha256": "b7b69ffe81365babf46bb2afdc11aa95de5909d76387c090fc32da340a16535d"
+    },
+    {
+      "file": "data/tmx/sessions/session_60.tmx.gz",
+      "bytes": 907012,
+      "sha256": "5b980988eb884b4ef0daed282bcd642e223918b506cb3e55176e50458a29d50c"
+    },
+    {
+      "file": "data/tmx/sessions/session_61.tmx.gz",
+      "bytes": 1067792,
+      "sha256": "930568f49224105287bec2841fa0eb6ccc909ff0be6b0ee61fe9a1f389a67638"
+    },
+    {
+      "file": "data/tmx/sessions/session_62.tmx.gz",
+      "bytes": 1228611,
+      "sha256": "e1dc3d82ba8d934b7786785e3c5b14cbe4336f2d90218afdc909516f6210bf38"
+    },
+    {
+      "file": "data/tmx/sessions/session_63.tmx.gz",
+      "bytes": 1122930,
+      "sha256": "90f8cb26d1dde521d64234b3d0da9a5483aaaf616aa5a038584f73d036a310da"
+    },
+    {
+      "file": "data/tmx/sessions/session_64.tmx.gz",
+      "bytes": 1096266,
+      "sha256": "a09b666a77480a29530c5ad09df93fc0cb8231897e1f7baedd9eb34e11c7f859"
+    },
+    {
+      "file": "data/tmx/sessions/session_65.tmx.gz",
+      "bytes": 1204943,
+      "sha256": "38f6a9489aed0441667fe7e6639d58a5589ec51dfe90c6f39272f9e1db6727d3"
+    },
+    {
+      "file": "data/tmx/sessions/session_66.tmx.gz",
+      "bytes": 1369809,
+      "sha256": "12598b25451f4a1b7940aaf74a424bebcfdf6b19b01e24b47ce51a6f734f7732"
+    },
+    {
+      "file": "data/tmx/sessions/session_67.tmx.gz",
+      "bytes": 1161216,
+      "sha256": "8e9cac3fbd82c967958bf03513a1f5f2c34d3458d6804b8d136df84539f66c29"
+    },
+    {
+      "file": "data/tmx/sessions/session_68.tmx.gz",
+      "bytes": 1517977,
+      "sha256": "ae0366b08af2e5f78d16ebd124685832c12d2bf3f36c39d6a076354a79d90abc"
+    },
+    {
+      "file": "data/tmx/sessions/session_69.tmx.gz",
+      "bytes": 1759524,
+      "sha256": "9f2f99bb4d89f5792fdc1ec42ddd194135e47b88669e636adda8abb5810d04f8"
+    },
+    {
+      "file": "data/tmx/sessions/session_70.tmx.gz",
+      "bytes": 1557826,
+      "sha256": "2001561ca195b336250e0ac3145735e575ee4b2dac4d4e93718f9340f272f67b"
+    },
+    {
+      "file": "data/tmx/sessions/session_71.tmx.gz",
+      "bytes": 738846,
+      "sha256": "4f9f644b899954fe54ba9c3f5a8402bfadfbdfb3a072197b838fd966d2a8cf0f"
+    },
+    {
+      "file": "data/tmx/sessions/session_72.tmx.gz",
+      "bytes": 591881,
+      "sha256": "1d3f98e6aaba1af0ea8635fef68e6d55916d44d1886ff63503d4955a94d483c5"
+    },
+    {
+      "file": "data/tmx/sessions/session_73.tmx.gz",
+      "bytes": 992551,
+      "sha256": "9db46af0b62aecefcb783af57e885639e02f430c9e7889edbda06a0c3934eec9"
+    },
+    {
+      "file": "data/tmx/sessions/session_74.tmx.gz",
+      "bytes": 1010754,
+      "sha256": "bd71545f865dbdfd6b0aa2aa13bc15f5b0e243a7949be31b65a7436f5f9cbd5f"
+    },
+    {
+      "file": "data/tmx/sessions/session_75.tmx.gz",
+      "bytes": 1186919,
+      "sha256": "53932d43eabcb0478b28989ec892c5b1097841d82f8604dd599571f4f2e919c8"
+    },
+    {
+      "file": "data/tmx/sessions/session_76.tmx.gz",
+      "bytes": 1831332,
+      "sha256": "f0dce396186d153ba760b806527bdbae8e2755e0c117ece0cbb9f71a17e4053d"
+    },
+    {
+      "file": "data/tmx/sessions/session_77.tmx.gz",
+      "bytes": 2826357,
+      "sha256": "9ad8665c05369128ea9c6c562cbd104d9fae2bd4d8e65678e17a4b36d8bf87ab"
+    },
+    {
+      "file": "data/tmx/sessions/session_78.tmx.gz",
+      "bytes": 3139547,
+      "sha256": "b6683dfb088eea42c0ffad131c2a389e6d067bd8dc0e6f0e3a87d04b9913c687"
+    },
+    {
+      "file": "data/tmx/sessions/session_79.tmx.gz",
+      "bytes": 169840,
+      "sha256": "883671fa317899f2d1775f42d37c8d277f8d3388770f656b129a977ecc55b648"
+    },
+    {
+      "file": "metadata/DOCUMENT_INDEX.tsv",
+      "bytes": 111129,
+      "sha256": "a18a71aab03462c4e9cf40c52cfffb4c5bf58bcc5a07dd031f1ca9d7e423e8c9"
+    },
+    {
+      "file": "metadata/SESSION_STATISTICS.tsv",
+      "bytes": 1083,
+      "sha256": "7bdbafe810212b4c120772fa81f7665e208c85e0084dd44ed54bf2e21346866a"
+    },
+    {
+      "file": "metadata/STATISTICS.json",
+      "bytes": 780,
+      "sha256": "ecb3d2ddc5ae177d4e97a9c84056c8890143c773bb1c727afc08e9dc2cbc3e76"
+    },
+    {
+      "file": "metadata/TMX_EXPORT_STATS.json",
+      "bytes": 6103,
+      "sha256": "51c93859c63da8d97fdb1cbe8b1e2053b39686e26c93b7e6c409702a27c67dac"
+    },
+    {
+      "file": "metadata/TMX_SESSION_COUNTS.tsv",
+      "bytes": 700,
+      "sha256": "a605e9a2644c67c010f172e75b61173c88751b00714edd56d22711a4d3c418cb"
+    }
   ],
-  "independent_semantic_qa_claimed": false,
-  "later_aire_revisions_checked": false,
-  "publication_contents": "current website visible rows + separate frozen source layer + metadata; not a full SSD/AIRE backup",
-  "publication_scope": "1,957 bilingual documents, sessions 45–79",
-  "publication_state": "FINAL_VERSIONED_SNAPSHOT_WITH_DOCUMENTED_LIMITATIONS",
-  "qa_all_rows": 338638,
-  "qa_documents": 1957,
-  "qa_excluded_rows": 61800,
-  "qa_review_status_counts": {
-    "finished": 163,
-    "in_progress": 428,
-    "not_reviewed": 1366
-  },
-  "qa_state": "STRUCTURAL_QA_PASS_NOT_SEMANTIC_REVIEW",
-  "qa_unbound_added_rows": 71633,
-  "qa_visible_empty_rows": 441,
-  "qa_visible_rows": 276838,
-  "source_baseline_export_date": "2026-10-12",
-  "source_revision_database_last_saved_utc": "2026-10-23T05:34:00Z",
-  "source_snapshot_sha256": {
-    "DOCUMENT_INDEX.tsv": "27b09c462eeeae74ca5af91a1f7f3bc711fa154384f0bed9a5623a76a767655d",
-    "FROZEN_COMPANION_LINKS.jsonl.gz": "a1cf37cdf523f09c303c427db1f84828a3fdc4b9f0218372c5669d32558b5d77",
-    "FROZEN_ORIGINAL_UNITS.jsonl.gz": "85b4dfcbc92ec60cbd56a61bba311422b996a9da9f4a087859e808ef0cdacd03",
-    "PRIMARY_SELECTED_LINKS.jsonl.gz": "fc57dbaf82e97fa2b257312658e22035bd8981bb6ff332d78e7ac3f07ed1ebc0",
-    "review_database_sqlite3": "22779f6347547705a036180e7dce924925dd592505de9a2a171908b7db9db4d7",
-    "website_index_html": "39f8b2767ef99592652d802c631258f7baac5667992ef019b93325d0eb3146d8",
-    "website_index_json": "794a3d909537d9cfed72670e7fe52d2c7da566ab0c61bfe28c9bdc33ddd6bb71"
-  },
-  "structural_qa_passed": true,
-  "tmx": {
-    "excluded_from_tmx_but_in_current_jsonl": 3420,
+  "source_provenance": {
+    "description": "Earlier frozen source-unit and alignment representation retained unchanged for provenance. Official UN documents are the underlying source. The released v1.0.1 correspondences are in data/current/.",
     "files": [
-      "data/tmx/UN6C_v1.0_en-ar.tmx.gz"
-    ],
-    "format": "TMX 1.4",
-    "source_layer": "current_website_visible_rows",
-    "translation_units": 273418,
-    "xml_1_0_replacement_characters": 92
+      {
+        "file": "data/baseline_v16/DOCUMENT_INDEX.tsv",
+        "bytes": 459770,
+        "sha256": "27b09c462eeeae74ca5af91a1f7f3bc711fa154384f0bed9a5623a76a767655d"
+      },
+      {
+        "file": "data/baseline_v16/FROZEN_COMPANION_LINKS.jsonl.gz",
+        "bytes": 4804446,
+        "sha256": "a1cf37cdf523f09c303c427db1f84828a3fdc4b9f0218372c5669d32558b5d77"
+      },
+      {
+        "file": "data/baseline_v16/FROZEN_ORIGINAL_UNITS.jsonl.gz",
+        "bytes": 49561858,
+        "sha256": "85b4dfcbc92ec60cbd56a61bba311422b996a9da9f4a087859e808ef0cdacd03"
+      },
+      {
+        "file": "data/baseline_v16/PRIMARY_SELECTED_LINKS.jsonl.gz",
+        "bytes": 17817522,
+        "sha256": "fc57dbaf82e97fa2b257312658e22035bd8981bb6ff332d78e7ac3f07ed1ebc0"
+      }
+    ]
   },
-  "version": "v1.0"
+  "verification": {
+    "structural_and_format_reconciliation": "passed",
+    "formats": "The complete and session JSONL/TSV/TMX files reconcile to the selected corpus correspondences after documented line-ending and page-feed whitespace normalization.",
+    "semantic_scope": "Structural and format checks do not constitute independent manual adjudication of every correspondence."
+  }
 }

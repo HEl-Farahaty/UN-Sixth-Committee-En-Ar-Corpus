@@ -1,42 +1,48 @@
-# UN6C v1.0 — United Nations Sixth Committee English–Arabic Parallel Corpus
+# UN6C v1.0.1 — United Nations Sixth Committee English–Arabic Parallel Corpus
 
-**Version:** 1.0 · **Publication snapshot:** 16 November 2026 · **Coverage:** General Assembly sessions 45–79 (1990–2024)
+**Version:** 1.0.1 · **Publication date:** 1 January 2027 · **Coverage:** General Assembly sessions 45–79 (1990–2024)
 
-This is the first stable, review-inclusive dataset release of UN6C. It contains **1,957 bilingual document identities** and **276,838 active correspondence rows** reconstructed from the October 2026 integrated review website and its saved per-document SQLite revisions.
+UN6C contains 1,957 bilingual Sixth Committee document identities and 290,447 English–Arabic correspondence records.
 
-## Which files represent the current corpus?
+| Measure | Count |
+|---|---:|
+| Sessions | 35 |
+| Bilingual documents | 1,957 |
+| Bilingual correspondences | 290,290 |
+| English-only correspondences | 120 |
+| Arabic-only correspondences | 37 |
+| Total correspondences | 290,447 |
+| English words | 9,062,482 |
+| Arabic words | 7,845,116 |
 
-**Use `data/current/` for the released English–Arabic correspondence data.** This layer follows the website's source-text construction, saved row overlays, inserted row ordering, and explicit row exclusions. It is not identical to the original automatic alignment layer.
+Word counts use whitespace-delimited tokens in the exported text, excluding blank language sides. Line endings and page-feed whitespace are normalised to LF consistently across formats.
 
-- `data/current/WEBSITE_VISIBLE_CORRESPONDENCES.jsonl.gz` (or its per-session shards under `data/current/sessions/`) contains the latest effective **visible** website correspondences in the available local snapshot, including corrected text, edited groups, unmatched passages and newly inserted records.
-- `metadata/DOCUMENT_INDEX_WITH_REVIEW_STATUS.tsv` lists all documents and their effective review statuses.
-- `metadata/REVIEW_STATUS.tsv` and `metadata/SESSION_STATISTICS.tsv` describe per-document and per-session coverage.
+## Access the corpus
 
-## Original source-linked representation (historical frozen layer)
+- [Complete correspondence dataset (JSONL.GZ)](data/current/WEBSITE_VISIBLE_CORRESPONDENCES.jsonl.gz)
+- [Session-level JSONL and TSV files](data/current/sessions/)
+- [Complete translation memory (TMX.GZ)](data/tmx/UN6C_v1.0_en-ar.tmx.gz)
+- [Session-level translation memories](data/tmx/sessions/)
+- [Document index](metadata/DOCUMENT_INDEX.tsv)
+- [Session statistics](metadata/SESSION_STATISTICS.tsv)
 
-`data/baseline_v16/` holds the four-file canonical export:
+The correspondence dataset retains bilingual and one-sided records in document order. The TMX derivative includes only bilingual records. The complete-file paths retain their established names for compatibility; the content is the v1.0.1 edition. See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field conventions, [PUBLICATION_MANIFEST.json](metadata/PUBLICATION_MANIFEST.json) for dataset provenance and counts, and [SHA256SUMS.txt](SHA256SUMS.txt) for file integrity.
+
+## Scope and representation
+
+English and Arabic documents are paired by their UN symbols and edition designations. Revisions, addenda and corrigenda remain separate identities. The corpus preserves unmatched passages within admitted document pairs, source-language differences, and grouped 1:N or N:1 correspondences. A correspondence record may represent a sentence, a group of sentences, a legal clause, a heading, a table row or corresponding document metadata; it is not necessarily a single sentence or an independent translation unit. Source-language content is not reconstructed by translating unmatched passages.
+
+The release reflects the effective corpus alignments and has undergone structural and integrity checks. These checks do not constitute independent manual adjudication of every correspondence.
+
+## Original source-linked representation
+
+The earlier frozen source-unit and alignment representation is retained in [data/baseline_v16/](data/baseline_v16/) for provenance:
 
 - `DOCUMENT_INDEX.tsv`
 - `FROZEN_ORIGINAL_UNITS.jsonl.gz`
 - `FROZEN_COMPANION_LINKS.jsonl.gz`
 - `PRIMARY_SELECTED_LINKS.jsonl.gz`
 
-This original-unit and primary-link representation preserves source-level identity and provenance.
-## Scope and review interpretation
+This separate layer preserves the original unit identifiers and source alignment links. Use the released correspondence dataset in `data/current/` for the v1.0.1 text and alignments; do not infer unit membership where it has not been established.
 
-- The corpus comprises bilingual documents whose English and Arabic UN symbols and version designations match. Revisions, addenda and corrigenda remain separate document identities. One-language documents outside this admitted frame are excluded; unmatched English/Arabic passages *within* admitted bilingual documents are retained.
-- 71,633 visible added rows have no frozen-unit membership. They are intentionally retained as unbound website records; identifiers are not invented.
-
-
-
-## Formats and processing
-
-`JSONL.GZ` stores UTF-8 JSON objects, preserving Arabic text and source/review metadata. TSV files are UTF-8 tabular indexes. The released row's `doc_key`, `doc_id`, `session`, `key`, `display_order_candidate`, `en`, `ar`, `english_text`, `arabic_text`, `visible`, `correspondence_type`, `source` and `review_status` fields support document-aware retrieval. Missing unit identifiers are genuinely absent; do not infer them from the text.
-
-`metadata/PUBLICATION_MANIFEST.json` records release provenance, counts, hashes of the source snapshots, and structural QA scope. 
-
-The original official UN documents are the underlying provenance. See the associated corpus paper for the selection and processing methodology; follow the repository's applicable licensing terms for reuse. This release does not add a new licence to UN documents.
-
-## TMX translation memory
-
-The file(s) in `data/tmx/` contain the matching bilingual EN–AR text groups as TMX 1.4, with document, session, group, unit-ID (when present), and review-status properties. Large TMX files are automatically divided into individual session files. It is a **derivative** of `data/current/` and does **not** replace the JSONL release. The TMX export omits English-only, Arabic-only and empty records because they cannot form bilingual translation units; all are retained in current JSONL. Grouped 1:N/N:1 passages remain single TMX translation units. For exact source text and provenance use JSONL. See `metadata/TMX_EXPORT_STATS.json` and `metadata/TMX_SESSION_COUNTS.tsv` for counts and format limitations.
+The original official UN documents are the underlying provenance. See the associated corpus paper for selection and processing methodology; follow the repository's applicable licensing terms for reuse. This release does not add a new licence to UN documents.

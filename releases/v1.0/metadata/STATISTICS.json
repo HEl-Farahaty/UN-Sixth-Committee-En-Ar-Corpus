@@ -1,0 +1,14 @@
+{
+  "version": "1.0.1",
+  "date": "2027-01-01",
+  "documents": 1957,
+  "sessions": 35,
+  "bilingual_rows": 290290,
+  "english_only_rows": 120,
+  "arabic_only_rows": 37,
+  "records": 290447,
+  "english_words": 9062482,
+  "arabic_words": 7845116,
+  "word_count_definition": "Whitespace-delimited tokens in exported English and Arabic segment text; excludes blank side.",
+  "format_notes": "Text is preserved as selected in the corpus, with line-ending and page-feed whitespace normalised to LF for interoperable text and XML formats. Blank-both records and excluded material are omitted. TMX contains bilingual records only; JSONL and TSV also retain one-sided records. Original unit IDs are provenance anchors and may be empty on segments created within a larger original unit."
+}
